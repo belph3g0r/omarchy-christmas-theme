@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780">
-  <style>rect.swatch { stroke: #718474; stroke-opacity: .5; }</style>
-  <rect width="1200" height="780" fill="#141d18"/>
-  <text x="52" y="60" fill="#f3ead7" font-family="sans-serif" font-size="30" font-weight="700">Christmas palette</text>
-  <text x="52" y="91" fill="#b8c3b5" font-family="sans-serif" font-size="15">Every color used by the Omarchy theme</text>
+  <style>rect.swatch { stroke: #77877b; stroke-opacity: .5; }</style>
+  <rect width="1200" height="780" fill="#111814"/>
+  <text x="52" y="60" fill="#f4eddf" font-family="sans-serif" font-size="30" font-weight="700">Christmas palette</text>
+  <text x="52" y="91" fill="#c2c9bc" font-family="sans-serif" font-size="15">Every color used by the Omarchy theme</text>
   <g font-family="sans-serif" font-size="16">
-    <rect class="swatch" x="52" y="120" width="42" height="30" rx="5" fill="#d94b4b"/><text x="110" y="141" fill="#f3ead7">accent</text><text x="515" y="141" fill="#b8c3b5">#d94b4b</text>
-    <rect class="swatch" x="52" y="165" width="42" height="30" rx="5" fill="#3c5144"/><text x="110" y="186" fill="#f3ead7">selection</text><text x="515" y="186" fill="#b8c3b5">#3c5144</text>
-    <rect class="swatch" x="52" y="210" width="42" height="30" rx="5" fill="#4b5c50"/><text x="110" y="231" fill="#f3ead7">muted</text><text x="515" y="231" fill="#b8c3b5">#4b5c50</text>
-    <rect class="swatch" x="52" y="255" width="42" height="30" rx="5" fill="#26372e"/><text x="110" y="276" fill="#f3ead7">background</text><text x="515" y="276" fill="#b8c3b5">#26372e</text>
-    <rect class="swatch" x="52" y="300" width="42" height="30" rx="5" fill="#1c2922"/><text x="110" y="321" fill="#f3ead7">dark_background</text><text x="515" y="321" fill="#b8c3b5">#1c2922</text>
-    <rect class="swatch" x="52" y="345" width="42" height="30" rx="5" fill="#141d18"/><text x="110" y="366" fill="#f3ead7">darker_background</text><text x="515" y="366" fill="#b8c3b5">#141d18</text>
-    <rect class="swatch" x="52" y="390" width="42" height="30" rx="5" fill="#31463a"/><text x="110" y="411" fill="#f3ead7">lighter_background</text><text x="515" y="411" fill="#b8c3b5">#31463a</text>
-    <rect class="swatch" x="52" y="435" width="42" height="30" rx="5" fill="#f3ead7"/><text x="110" y="456" fill="#f3ead7">foreground</text><text x="515" y="456" fill="#b8c3b5">#f3ead7</text>
-    <rect class="swatch" x="52" y="480" width="42" height="30" rx="5" fill="#718474"/><text x="110" y="501" fill="#f3ead7">dark_foreground</text><text x="515" y="501" fill="#b8c3b5">#718474</text>
-    <rect class="swatch" x="52" y="525" width="42" height="30" rx="5" fill="#b8c3b5"/><text x="110" y="546" fill="#f3ead7">light_foreground</text><text x="515" y="546" fill="#b8c3b5">#b8c3b5</text>
-    <rect class="swatch" x="52" y="570" width="42" height="30" rx="5" fill="#fff7e8"/><text x="110" y="591" fill="#f3ead7">bright_foreground</text><text x="515" y="591" fill="#b8c3b5">#fff7e8</text>
-    <rect class="swatch" x="52" y="615" width="42" height="30" rx="5" fill="#e45b57"/><text x="110" y="636" fill="#f3ead7">red</text><text x="515" y="636" fill="#b8c3b5">#e45b57</text>
-    <rect class="swatch" x="52" y="660" width="42" height="30" rx="5" fill="#18251f"/><text x="110" y="681" fill="#f3ead7">splash_background</text><text x="515" y="681" fill="#b8c3b5">#18251f</text>
+    <rect class="swatch" x="52" y="120" width="42" height="30" rx="5" fill="#d1434b"/><text x="110" y="141" fill="#f4eddf">accent</text><text x="515" y="141" fill="#c2c9bc">#d1434b</text>
+    <rect class="swatch" x="52" y="165" width="42" height="30" rx="5" fill="#3b5142"/><text x="110" y="186" fill="#f4eddf">selection</text><text x="515" y="186" fill="#c2c9bc">#3b5142</text>
+    <rect class="swatch" x="52" y="210" width="42" height="30" rx="5" fill="#5b705e"/><text x="110" y="231" fill="#f4eddf">muted</text><text x="515" y="231" fill="#c2c9bc">#5b705e</text>
+    <rect class="swatch" x="52" y="255" width="42" height="30" rx="5" fill="#202c24"/><text x="110" y="276" fill="#f4eddf">background</text><text x="515" y="276" fill="#c2c9bc">#202c24</text>
+    <rect class="swatch" x="52" y="300" width="42" height="30" rx="5" fill="#19221c"/><text x="110" y="321" fill="#f4eddf">dark_background</text><text x="515" y="321" fill="#c2c9bc">#19221c</text>
+    <rect class="swatch" x="52" y="345" width="42" height="30" rx="5" fill="#111814"/><text x="110" y="366" fill="#f4eddf">darker_background</text><text x="515" y="366" fill="#c2c9bc">#111814</text>
+    <rect class="swatch" x="52" y="390" width="42" height="30" rx="5" fill="#2b3c30"/><text x="110" y="411" fill="#f4eddf">lighter_background</text><text x="515" y="411" fill="#c2c9bc">#2b3c30</text>
+    <rect class="swatch" x="52" y="435" width="42" height="30" rx="5" fill="#f4eddf"/><text x="110" y="456" fill="#f4eddf">foreground</text><text x="515" y="456" fill="#c2c9bc">#f4eddf</text>
+    <rect class="swatch" x="52" y="480" width="42" height="30" rx="5" fill="#77877b"/><text x="110" y="501" fill="#f4eddf">dark_foreground</text><text x="515" y="501" fill="#c2c9bc">#77877b</text>
+    <rect class="swatch" x="52" y="525" width="42" height="30" rx="5" fill="#c2c9bc"/><text x="110" y="546" fill="#f4eddf">light_foreground</text><text x="515" y="546" fill="#c2c9bc">#c2c9bc</text>
+    <rect class="swatch" x="52" y="570" width="42" height="30" rx="5" fill="#fff8ea"/><text x="110" y="591" fill="#f4eddf">bright_foreground</text><text x="515" y="591" fill="#c2c9bc">#fff8ea</text>
+    <rect class="swatch" x="52" y="615" width="42" height="30" rx="5" fill="#df6868"/><text x="110" y="636" fill="#f4eddf">red</text><text x="515" y="636" fill="#c2c9bc">#df6868</text>
+    <rect class="swatch" x="52" y="660" width="42" height="30" rx="5" fill="#121c16"/><text x="110" y="681" fill="#f4eddf">splash_background</text><text x="515" y="681" fill="#c2c9bc">#121c16</text>
 
-    <rect class="swatch" x="620" y="120" width="42" height="30" rx="5" fill="#e7bf70"/><text x="678" y="141" fill="#f3ead7">yellow</text><text x="1080" y="141" fill="#b8c3b5">#e7bf70</text>
-    <rect class="swatch" x="620" y="165" width="42" height="30" rx="5" fill="#c83f45"/><text x="678" y="186" fill="#f3ead7">orange</text><text x="1080" y="186" fill="#b8c3b5">#c83f45</text>
-    <rect class="swatch" x="620" y="210" width="42" height="30" rx="5" fill="#9bbf78"/><text x="678" y="231" fill="#f3ead7">green</text><text x="1080" y="231" fill="#b8c3b5">#9bbf78</text>
-    <rect class="swatch" x="620" y="255" width="42" height="30" rx="5" fill="#83c6a0"/><text x="678" y="276" fill="#f3ead7">cyan</text><text x="1080" y="276" fill="#b8c3b5">#83c6a0</text>
-    <rect class="swatch" x="620" y="300" width="42" height="30" rx="5" fill="#85b8c9"/><text x="678" y="321" fill="#f3ead7">blue</text><text x="1080" y="321" fill="#b8c3b5">#85b8c9</text>
-    <rect class="swatch" x="620" y="345" width="42" height="30" rx="5" fill="#d99ab0"/><text x="678" y="366" fill="#f3ead7">magenta</text><text x="1080" y="366" fill="#b8c3b5">#d99ab0</text>
-    <rect class="swatch" x="620" y="390" width="42" height="30" rx="5" fill="#765442"/><text x="678" y="411" fill="#f3ead7">brown</text><text x="1080" y="411" fill="#b8c3b5">#765442</text>
-    <rect class="swatch" x="620" y="435" width="42" height="30" rx="5" fill="#ff7770"/><text x="678" y="456" fill="#f3ead7">bright_red</text><text x="1080" y="456" fill="#b8c3b5">#ff7770</text>
-    <rect class="swatch" x="620" y="480" width="42" height="30" rx="5" fill="#f5d58a"/><text x="678" y="501" fill="#f3ead7">bright_yellow</text><text x="1080" y="501" fill="#b8c3b5">#f5d58a</text>
-    <rect class="swatch" x="620" y="525" width="42" height="30" rx="5" fill="#b8d991"/><text x="678" y="546" fill="#f3ead7">bright_green</text><text x="1080" y="546" fill="#b8c3b5">#b8d991</text>
-    <rect class="swatch" x="620" y="570" width="42" height="30" rx="5" fill="#a3dfbb"/><text x="678" y="591" fill="#f3ead7">bright_cyan</text><text x="1080" y="591" fill="#b8c3b5">#a3dfbb</text>
-    <rect class="swatch" x="620" y="615" width="42" height="30" rx="5" fill="#a4d4e3"/><text x="678" y="636" fill="#f3ead7">bright_blue</text><text x="1080" y="636" fill="#b8c3b5">#a4d4e3</text>
-    <rect class="swatch" x="620" y="660" width="42" height="30" rx="5" fill="#edb4c5"/><text x="678" y="681" fill="#f3ead7">bright_magenta</text><text x="1080" y="681" fill="#b8c3b5">#edb4c5</text>
+    <rect class="swatch" x="620" y="120" width="42" height="30" rx="5" fill="#d2a850"/><text x="678" y="141" fill="#f4eddf">yellow</text><text x="1080" y="141" fill="#c2c9bc">#d2a850</text>
+    <rect class="swatch" x="620" y="165" width="42" height="30" rx="5" fill="#ba5141"/><text x="678" y="186" fill="#f4eddf">orange</text><text x="1080" y="186" fill="#c2c9bc">#ba5141</text>
+    <rect class="swatch" x="620" y="210" width="42" height="30" rx="5" fill="#719e61"/><text x="678" y="231" fill="#f4eddf">green</text><text x="1080" y="231" fill="#c2c9bc">#719e61</text>
+    <rect class="swatch" x="620" y="255" width="42" height="30" rx="5" fill="#78ae91"/><text x="678" y="276" fill="#f4eddf">cyan</text><text x="1080" y="276" fill="#c2c9bc">#78ae91</text>
+    <rect class="swatch" x="620" y="300" width="42" height="30" rx="5" fill="#7897b5"/><text x="678" y="321" fill="#f4eddf">blue</text><text x="1080" y="321" fill="#c2c9bc">#7897b5</text>
+    <rect class="swatch" x="620" y="345" width="42" height="30" rx="5" fill="#ac5c70"/><text x="678" y="366" fill="#f4eddf">magenta</text><text x="1080" y="366" fill="#c2c9bc">#ac5c70</text>
+    <rect class="swatch" x="620" y="390" width="42" height="30" rx="5" fill="#806448"/><text x="678" y="411" fill="#f4eddf">brown</text><text x="1080" y="411" fill="#c2c9bc">#806448</text>
+    <rect class="swatch" x="620" y="435" width="42" height="30" rx="5" fill="#f17675"/><text x="678" y="456" fill="#f4eddf">bright_red</text><text x="1080" y="456" fill="#c2c9bc">#f17675</text>
+    <rect class="swatch" x="620" y="480" width="42" height="30" rx="5" fill="#f1cd78"/><text x="678" y="501" fill="#f4eddf">bright_yellow</text><text x="1080" y="501" fill="#c2c9bc">#f1cd78</text>
+    <rect class="swatch" x="620" y="525" width="42" height="30" rx="5" fill="#a5c985"/><text x="678" y="546" fill="#f4eddf">bright_green</text><text x="1080" y="546" fill="#c2c9bc">#a5c985</text>
+    <rect class="swatch" x="620" y="570" width="42" height="30" rx="5" fill="#9bd1b3"/><text x="678" y="591" fill="#f4eddf">bright_cyan</text><text x="1080" y="591" fill="#c2c9bc">#9bd1b3</text>
+    <rect class="swatch" x="620" y="615" width="42" height="30" rx="5" fill="#a4c4de"/><text x="678" y="636" fill="#f4eddf">bright_blue</text><text x="1080" y="636" fill="#c2c9bc">#a4c4de</text>
+    <rect class="swatch" x="620" y="660" width="42" height="30" rx="5" fill="#d58d9f"/><text x="678" y="681" fill="#f4eddf">bright_magenta</text><text x="1080" y="681" fill="#c2c9bc">#d58d9f</text>
   </g>
-  <g font-family="sans-serif" font-size="13" fill="#b8c3b5">
-    <text x="52" y="750">splash_foreground = foreground (#f3ead7)</text>
-    <text x="620" y="750">splash_accent = orange (#c83f45)</text>
+  <g font-family="sans-serif" font-size="13" fill="#c2c9bc">
+    <text x="52" y="750">splash_foreground = foreground (#f4eddf)</text>
+    <text x="620" y="750">splash_accent = #c64049</text>
   </g>
 </svg>
