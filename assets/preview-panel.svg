@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="900" viewBox="0 0 520 900">
+  <rect width="520" height="900" fill="#141d18" fill-opacity="0.94"/>
+  <text x="42" y="62" fill="#f3ead7" font-family="sans-serif" font-size="34" font-weight="700">CHRISTMAS</text>
+  <text x="42" y="91" fill="#b8c3b5" font-family="sans-serif" font-size="16">OMARCHY THEME · EVERGREEN / HOLLY / SNOW</text>
+  <g font-family="sans-serif" font-size="17">
+    <rect x="42" y="132" width="54" height="38" rx="6" fill="#26372e" stroke="#b8c3b5" stroke-opacity="0.35"/><text x="112" y="157" fill="#f3ead7">background</text><text x="400" y="157" fill="#b8c3b5">#26372e</text>
+    <rect x="42" y="191" width="54" height="38" rx="6" fill="#f3ead7"/><text x="112" y="216" fill="#f3ead7">foreground</text><text x="400" y="216" fill="#b8c3b5">#f3ead7</text>
+    <rect x="42" y="250" width="54" height="38" rx="6" fill="#d94b4b"/><text x="112" y="275" fill="#f3ead7">accent</text><text x="400" y="275" fill="#b8c3b5">#d94b4b</text>
+    <rect x="42" y="309" width="54" height="38" rx="6" fill="#e45b57"/><text x="112" y="334" fill="#f3ead7">red</text><text x="400" y="334" fill="#b8c3b5">#e45b57</text>
+    <rect x="42" y="368" width="54" height="38" rx="6" fill="#9bbf78"/><text x="112" y="393" fill="#f3ead7">green</text><text x="400" y="393" fill="#b8c3b5">#9bbf78</text>
+    <rect x="42" y="427" width="54" height="38" rx="6" fill="#e7bf70"/><text x="112" y="452" fill="#f3ead7">yellow</text><text x="400" y="452" fill="#b8c3b5">#e7bf70</text>
+    <rect x="42" y="486" width="54" height="38" rx="6" fill="#83c6a0"/><text x="112" y="511" fill="#f3ead7">cyan</text><text x="400" y="511" fill="#b8c3b5">#83c6a0</text>
+    <rect x="42" y="545" width="54" height="38" rx="6" fill="#85b8c9"/><text x="112" y="570" fill="#f3ead7">blue</text><text x="400" y="570" fill="#b8c3b5">#85b8c9</text>
+    <rect x="42" y="604" width="54" height="38" rx="6" fill="#d99ab0"/><text x="112" y="629" fill="#f3ead7">magenta</text><text x="400" y="629" fill="#b8c3b5">#d99ab0</text>
+    <rect x="42" y="663" width="54" height="38" rx="6" fill="#765442"/><text x="112" y="688" fill="#f3ead7">brown</text><text x="400" y="688" fill="#b8c3b5">#765442</text>
+    <rect x="42" y="722" width="54" height="38" rx="6" fill="#c83f45"/><text x="112" y="747" fill="#f3ead7">orange</text><text x="400" y="747" fill="#b8c3b5">#c83f45</text>
+    <rect x="42" y="781" width="54" height="38" rx="6" fill="#31463a"/><text x="112" y="806" fill="#f3ead7">lighter_background</text><text x="400" y="806" fill="#b8c3b5">#31463a</text>
+  </g>
+  <text x="42" y="862" fill="#b8c3b5" font-family="sans-serif" font-size="14">PAPERCRAFT icons · 6 Christmas wallpapers</text>
+</svg>
