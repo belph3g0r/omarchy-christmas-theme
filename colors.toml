@@ -1,0 +1,36 @@
+mode = "dark"
+
+# The boot splash uses Omarchy's logo, with these theme colors.
+splash_background = "#18251f"
+splash_foreground = "#f3ead7"
+splash_accent = "#c83f45"
+
+accent = "#d94b4b"
+selection = "#3c5144"
+muted = "#4b5c50"
+
+background = "#26372e"
+dark_background = "#1c2922"
+darker_background = "#141d18"
+lighter_background = "#31463a"
+
+foreground = "#f3ead7"
+dark_foreground = "#718474"
+light_foreground = "#b8c3b5"
+bright_foreground = "#fff7e8"
+
+red = "#e45b57"
+yellow = "#e7bf70"
+orange = "#c83f45"
+green = "#9bbf78"
+cyan = "#83c6a0"
+blue = "#85b8c9"
+magenta = "#d99ab0"
+brown = "#765442"
+
+bright_red = "#ff7770"
+bright_yellow = "#f5d58a"
+bright_green = "#b8d991"
+bright_cyan = "#a3dfbb"
+bright_blue = "#a4d4e3"
+bright_magenta = "#edb4c5"
